@@ -10,7 +10,14 @@ All models run through LiveKit Inference, so you need no Google key.
    - macOS: `brew install livekit-cli`
    - Linux: `curl -sSL https://get.livekit.io/cli | bash`
    - Windows: `winget install LiveKit.LiveKitCLI`
-3. In this folder, run:
+3. Clone this repo and go into its folder:
+
+   ```shell
+   git clone https://github.com/sourabhbagrecha/livekit-workshop.git
+   cd livekit-workshop
+   ```
+
+4. In that folder, run:
 
    ```shell
    lk cloud auth        # sign in and link your project
@@ -19,7 +26,7 @@ All models run through LiveKit Inference, so you need no Google key.
    uv run python -m livekit.agents download-files
    ```
 
-4. Check that it works: run `lk agent dev steps/step1-basic.py`, open the Agent Console link it prints, click
+5. Check that it works: run `lk agent dev steps/step1-basic.py`, open the Agent Console link it prints, click
    **Start a session**, and say hello.
 
 ## During the workshop
