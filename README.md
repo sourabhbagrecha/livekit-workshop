@@ -10,6 +10,30 @@ All models run through LiveKit Inference, so you need no Google key.
    - macOS: `brew install livekit-cli`
    - Linux: `curl -sSL https://get.livekit.io/cli | bash`
    - Windows: `winget install LiveKit.LiveKitCLI`
+
+   <details>
+   <summary><b>Install uv if you don't have it already</b></summary>
+
+   Run `uv --version`. If it prints a version, you can skip this.
+
+   macOS and Linux:
+
+   ```shell
+   curl -LsSf https://astral.sh/uv/install.sh | sh
+   ```
+
+   Windows (PowerShell):
+
+   ```powershell
+   powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+   ```
+
+   With Homebrew: `brew install uv`
+
+   Then open a new terminal and run `uv --version` to check that it works.
+
+   </details>
+
 3. Clone this repo and go into its folder:
 
    ```shell
