@@ -1,6 +1,6 @@
 # Voice agent workshop
 
-Build one voice agent in seven steps, with LiveKit Agents 1.9, Gemma 4 31B, and Gemini 3.8 Flash TTS.
+Build one voice agent in eight steps, with LiveKit Agents 1.9, Gemma 4 31B, and Gemini 3.8 Flash TTS.
 All models run through LiveKit Inference, so you need no Google key.
 
 ## Do this before the workshop (about 10 minutes)
@@ -73,6 +73,7 @@ by itself. To move to the next step, press Ctrl+C, run the next file, and open t
 | 5 | `step5-metrics.py` | Latency per turn and usage per session |
 | 6 | `step6-tools.py` | A weather tool and the LiveKit docs MCP server |
 | 7 | `step7-handoff.py` | A consent task and a handoff to a second agent |
+| 8 | `step8-guardrails.py` | A decision model that blocks prompt leaks, malicious prompts, and off-topic questions. Builds on step 6 |
 
 Fell behind? Run the current step and carry on.
 
